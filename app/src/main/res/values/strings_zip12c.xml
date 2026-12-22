@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ZIP 12C-2: Masuk dan Daftar terhubung ke server -->
+    <string name="auth_button_processing">Memproses…</string>
+    <string name="login_button_wait">Coba lagi dalam %1$s</string>
+    <string name="login_legacy_demo_info">Aplikasi kini terhubung ke server. Silakan masuk dengan akun server. Progres, kuis, dan simulasi lama di perangkat ini tetap tersimpan.</string>
+    <string name="auth_session_expired">Sesi berakhir. Silakan masuk lagi.</string>
+</resources>

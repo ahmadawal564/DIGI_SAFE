@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ikon satu warna untuk Android 13+ (Themed icons). Gembok berupa lubang pada perisai. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:scaleX="1.4"
+        android:scaleY="1.4"
+        android:translateX="20.4"
+        android:translateY="20.4">
+        <path
+            android:fillColor="#FF000000"
+            android:fillType="evenOdd"
+            android:pathData="M24,4 L40,10 V22 C40,32.5 33.4,40.6 24,44 C14.6,40.6 8,32.5 8,22 V10 Z M18,22 V18.5 A6,6 0 0 1 30,18.5 V22 H27 V18.5 A3,3 0 0 0 21,18.5 V22 Z M16,24.5 A2.5,2.5 0 0 1 18.5,22 H29.5 A2.5,2.5 0 0 1 32,24.5 V31.5 A2.5,2.5 0 0 1 29.5,34 H18.5 A2.5,2.5 0 0 1 16,31.5 Z M24,25.7 A1.9,1.9 0 0 1 25.55,28.7 L26,32 H22 L22.45,28.7 A1.9,1.9 0 0 1 24,25.7 Z" />
+    </group>
+</vector>

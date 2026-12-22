@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ZIP 11: redesign Beranda, Belajar, Simulasi, Profil -->
+
+    <!-- Beranda -->
+    <string name="home_hero_description">Ilustrasi siswa belajar keamanan digital dengan laptop berlogo perisai</string>
+    <string name="home_level_format">Level %1$s</string>
+    <string name="level_pemula">Pemula</string>
+    <string name="level_menengah">Menengah</string>
+    <string name="level_mahir">Mahir</string>
+    <string name="level_ahli">Ahli</string>
+    <string name="home_progress_cta">Terus belajar, kamu pasti bisa!</string>
+    <string name="home_progress_cta_done">Semua materi selesai. Hebat!</string>
+    <string name="home_continue_label">Lanjutkan Belajar</string>
+    <string name="home_continue_meta">%1$d menit baca · %2$s</string>
+    <string name="home_continue_done_title">Semua materi sudah selesai</string>
+    <string name="home_continue_done_meta">Buka Belajar untuk mengulang materi mana pun.</string>
+    <string name="home_quick_learn">Belajar</string>
+    <string name="home_quick_learn_sub">Materi</string>
+    <string name="home_quick_sim">Simulasi</string>
+    <string name="home_quick_sim_sub">Latihan</string>
+    <string name="home_quick_quiz">Kuis</string>
+    <string name="home_quick_quiz_sub">%1$d/%2$d selesai</string>
+    <string name="home_quick_profile">Profil</string>
+    <string name="home_quick_profile_sub">Akunku</string>
+    <string name="home_activity_title">Aktivitas Terbaru</string>
+    <string name="home_activity_empty">Belum ada aktivitas. Selesaikan kuis atau simulasi pertamamu, lalu riwayatnya tampil di sini.</string>
+    <string name="home_activity_quiz">Menyelesaikan %1$s</string>
+    <string name="home_activity_sim">Menyelesaikan simulasi %1$s</string>
+    <string name="home_activity_score">Nilai %1$d</string>
+    <string name="time_just_now">Baru saja</string>
+    <string name="time_minutes_ago">%1$d menit lalu</string>
+    <string name="time_hours_ago">%1$d jam lalu</string>
+    <string name="time_yesterday">Kemarin</string>
+    <string name="time_days_ago">%1$d hari lalu</string>
+
+    <!-- Belajar -->
+    <string name="learn_banner_title">Jaga Data, Jaga Masa Depan</string>
+    <string name="learn_banner_body">Pelajari materi keamanan digital untuk melindungi diri dan orang lain.</string>
+    <string name="learn_banner_description">Ilustrasi perisai dengan gembok dikelilingi daun</string>
+    <string name="learn_list_title">Daftar Materi</string>
+    <string name="learn_list_count">%1$d materi</string>
+    <string name="learn_card_meta">%1$d menit · %2$d bagian</string>
+    <string name="learn_status_done">Selesai</string>
+    <string name="learn_status_todo">Belum selesai</string>
+
+    <!-- Simulasi -->
+    <string name="sim_banner_text">Latih dirimu dengan skenario nyata kasus keamanan digital!</string>
+    <string name="sim_banner_description">Ilustrasi siswa dengan laptop berlogo perisai di dekat pesan peringatan</string>
+    <string name="sim_progress_title">Progres Simulasi</string>
+    <string name="sim_list_title">Skenario Tersedia</string>
+    <string name="sim_list_count">%1$d skenario</string>
+    <string name="sim_steps_meta">%1$d tahap</string>
+
+    <!-- Profil -->
+    <string name="profile_avatar_description">Avatar berisi huruf pertama namamu</string>
+    <string name="profile_stat_materials">Materi Selesai</string>
+    <string name="profile_stat_quiz">Kuis Selesai</string>
+    <string name="profile_stat_sim">Simulasi Selesai</string>
+    <string name="profile_badges_title">Pencapaian</string>
+    <string name="profile_badges_count">%1$d/%2$d</string>
+    <string name="profile_badges_note">Badge terbuka otomatis dari aktivitas belajarmu di perangkat ini.</string>
+    <string name="badge_locked">Terkunci</string>
+    <string name="badge_pemula_name">Pemula</string>
+    <string name="badge_pemula_rule">Selesaikan 1 materi</string>
+    <string name="badge_pembaca_name">Tuntas</string>
+    <string name="badge_pembaca_rule">Selesaikan semua materi</string>
+    <string name="badge_penjawab_name">Penjawab</string>
+    <string name="badge_penjawab_rule">Kerjakan 1 kuis</string>
+    <string name="badge_teliti_name">Teliti</string>
+    <string name="badge_teliti_rule">Nilai kuis 80 atau lebih</string>
+    <string name="badge_siaga_name">Siaga</string>
+    <string name="badge_siaga_rule">Selesaikan 1 simulasi</string>
+    <string name="badge_waspada_name">Waspada</string>
+    <string name="badge_waspada_rule">Skor simulasi 80 atau lebih</string>
+    <string name="badge_description_unlocked">%1$s, terbuka. %2$s</string>
+    <string name="badge_description_locked">%1$s, terkunci. Syarat: %2$s</string>
+    <string name="profile_menu_account">Informasi Akun</string>
+    <string name="profile_menu_account_sub">Nama, email, dan jenis akun</string>
+    <string name="profile_menu_help">Bantuan</string>
+    <string name="profile_menu_help_sub">Panduan menggunakan aplikasi</string>
+    <string name="profile_menu_about">Tentang Aplikasi</string>
+    <string name="profile_menu_about_sub">Versi dan penyimpanan data</string>
+    <string name="profile_banner_text">Terus belajar, jadi lebih aman di dunia digital!</string>
+    <string name="profile_banner_description">Ilustrasi perisai bertanda centang dengan bintang</string>
+    <string name="profile_account_dialog_title">Informasi Akun</string>
+    <string name="profile_account_dialog_body">Nama: %1$s\nEmail: %2$s\n\nAkun ini terdaftar di server DIGI SAFE. Progres, kuis, dan simulasi masih tersimpan di perangkat ini dan belum disinkronkan ke server.</string>
+    <string name="profile_help_dialog_title">Bantuan</string>
+    <string name="profile_help_dialog_body">Belajar: baca materi, lalu tekan Tandai selesai untuk menyimpan progresmu.\n\nKuis: buka Belajar lalu pilih Kuis. Nilai dan riwayat tiap pengerjaan tersimpan.\n\nSimulasi: pilih skenario, ambil keputusan di tiga tahap, lalu lihat skor dan penjelasannya.\n\nProgres, riwayat, dan badge dihitung dari aktivitasmu sendiri dan tersimpan di perangkat ini, terpisah untuk tiap akun.\n\nLevel: Pemula di bawah 30% materi selesai, Menengah mulai 30%, Mahir mulai 60%, Ahli jika semua materi selesai.</string>
+    <string name="profile_about_dialog_title">Tentang Aplikasi</string>
+    <string name="profile_about_dialog_body">DIGI SAFE versi %1$s\nAplikasi edukasi keamanan digital.\n\nSemua data (progres, kuis, simulasi) disimpan lokal di perangkat ini. Belum disinkronkan ke server.</string>
+    <string name="profile_dialog_close">Tutup</string>
+</resources>

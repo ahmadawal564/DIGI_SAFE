@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ic_clock · ilustrasi DIGI SAFE ZIP 10 · fiktif, gambar buatan sendiri -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:strokeColor="#FF000000"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M20.6,12.0 C20.6,16.7 16.7,20.6 12.0,20.6 C7.3,20.6 3.4,16.7 3.4,12.0 C3.4,7.3 7.3,3.4 12.0,3.4 C16.7,3.4 20.6,7.3 20.6,12.0 Z" />
+    <path
+        android:strokeColor="#FF000000"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M12.0,7.0 L12.0,12.0 L15.4,14.0" />
+</vector>

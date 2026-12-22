@@ -1,0 +1,660 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Katalog komponen DIGI SAFE (sementara, untuk menguji ZIP 02).
+    Halaman ini akan dihapus setelah semua komponen dipakai di halaman asli.
+-->
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clipToPadding="false"
+    android:scrollbars="none"
+    tools:ignore="HardcodedText">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="@dimen/ds_screen_padding"
+        android:paddingTop="@dimen/ds_space_l"
+        android:paddingEnd="@dimen/ds_screen_padding"
+        android:paddingBottom="@dimen/ds_space_xxl">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/button_back"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="-12dp"
+            android:text="@string/gallery_back" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/ds_space_xs"
+            android:text="@string/gallery_title"
+            android:textAppearance="?attr/textAppearanceHeadlineMedium"
+            android:textColor="@color/ds_dark_text"
+            />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/ds_space_s"
+            android:text="Semua komponen di bawah memakai warna, font, dan bentuk yang sama dengan seluruh aplikasi."
+            android:textAppearance="?attr/textAppearanceBodyMedium"
+            android:textColor="@color/ds_text_secondary"
+            />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/ds_space_xl"
+                android:letterSpacing="0.08"
+                android:textAllCaps="true"
+                android:text="Tombol"
+                android:textAppearance="?attr/textAppearanceLabelMedium"
+                android:textColor="@color/ds_blue"
+                />
+
+        <com.google.android.material.button.MaterialButton
+            style="@style/Widget.DigiSafe.Button.Primary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/ds_space_m"
+            android:text="Tombol utama" />
+
+        <com.google.android.material.button.MaterialButton
+            style="@style/Widget.DigiSafe.Button.Secondary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/ds_space_s"
+            android:text="Tombol sekunder" />
+
+        <com.google.android.material.button.MaterialButton
+            style="@style/Widget.DigiSafe.Button.Primary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/ds_space_s"
+            android:enabled="false"
+            android:text="Tombol nonaktif" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/ds_space_s"
+            android:text="Tekan dan tahan tombol: ukurannya mengecil sedikit dan muncul riak."
+            android:textAppearance="?attr/textAppearanceBodySmall"
+            android:textColor="@color/ds_text_secondary"
+            />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/ds_space_xxl"
+                android:letterSpacing="0.08"
+                android:textAllCaps="true"
+                android:text="Kolom input"
+                android:textAppearance="?attr/textAppearanceLabelMedium"
+                android:textColor="@color/ds_blue"
+                />
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/layout_email"
+            style="@style/Widget.DigiSafe.TextInputLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/ds_space_m"
+            android:hint="Email"
+            app:helperText="Contoh: nama@email.com"
+            app:helperTextEnabled="true">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textEmailAddress" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/layout_password"
+            style="@style/Widget.DigiSafe.TextInputLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/ds_space_m"
+            android:hint="Kata sandi"
+            app:endIconMode="password_toggle">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textPassword" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/layout_email_error"
+            style="@style/Widget.DigiSafe.TextInputLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/ds_space_m"
+            android:hint="Email (contoh pesan salah)">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textEmailAddress" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/ds_space_xxl"
+                android:letterSpacing="0.08"
+                android:textAllCaps="true"
+                android:text="Label dan badge"
+                android:textAppearance="?attr/textAppearanceLabelMedium"
+                android:textColor="@color/ds_blue"
+                />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/ds_space_m"
+            android:orientation="horizontal">
+
+            <TextView
+                style="@style/Widget.DigiSafe.Badge.Blue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Pemula" />
+
+            <TextView
+                style="@style/Widget.DigiSafe.Badge.Safe"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/ds_space_s"
+                android:text="Aman" />
+
+            <TextView
+                style="@style/Widget.DigiSafe.Badge.Danger"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/ds_space_s"
+                android:text="Bahaya" />
+
+            <TextView
+                style="@style/Widget.DigiSafe.Badge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/ds_space_s"
+                android:text="Netral" />
+
+        </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/ds_space_xxl"
+                android:letterSpacing="0.08"
+                android:textAllCaps="true"
+                android:text="Kartu materi"
+                android:textAppearance="?attr/textAppearanceLabelMedium"
+                android:textColor="@color/ds_blue"
+                />
+
+        <com.google.android.material.card.MaterialCardView
+            style="@style/Widget.DigiSafe.Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/ds_space_m"
+            android:clickable="true"
+            android:focusable="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:padding="@dimen/ds_space_l">
+
+                <ImageView
+                    android:layout_width="@dimen/ds_icon_tile"
+                    android:layout_height="@dimen/ds_icon_tile"
+                    android:background="@drawable/bg_tile_blue"
+                    android:importantForAccessibility="no"
+                    android:padding="12dp"
+                    android:src="@drawable/ic_lock"
+                    app:tint="@color/ds_blue" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/ds_space_l"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Keamanan kata sandi"
+                        android:textAppearance="?attr/textAppearanceTitleMedium"
+                        android:textColor="@color/ds_dark_text"
+                        />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:text="Cara membuat dan menjaga kata sandi yang kuat"
+                        android:textAppearance="?attr/textAppearanceBodySmall"
+                        android:textColor="@color/ds_text_secondary"
+                        />
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/ds_space_s"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            style="@style/Widget.DigiSafe.Badge.Blue"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="8 menit" />
+
+                        <TextView
+                            style="@style/Widget.DigiSafe.Badge"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="@dimen/ds_space_s"
+                            android:text="Pemula" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <ImageView
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_marginStart="@dimen/ds_space_s"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_chevron_right"
+                    app:tint="@color/ds_text_secondary" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/ds_space_s"
+            android:text="Kartu ini bisa disentuh: ada riak dan efek mengecil."
+            android:textAppearance="?attr/textAppearanceBodySmall"
+            android:textColor="@color/ds_text_secondary"
+            />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/ds_space_xxl"
+                android:letterSpacing="0.08"
+                android:textAllCaps="true"
+                android:text="Kartu informasi dan status"
+                android:textAppearance="?attr/textAppearanceLabelMedium"
+                android:textColor="@color/ds_blue"
+                />
+
+        <com.google.android.material.card.MaterialCardView
+            style="@style/Widget.DigiSafe.Card.Info"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/ds_space_m">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="@dimen/ds_space_l">
+
+                <ImageView
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_logo_shield" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/ds_space_m"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Tips hari ini"
+                        android:textAppearance="?attr/textAppearanceTitleSmall"
+                        android:textColor="@color/ds_blue_dark"
+                        />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:text="Jangan pernah membagikan kode OTP kepada siapa pun, termasuk yang mengaku dari bank."
+                        android:textAppearance="?attr/textAppearanceBodyMedium"
+                        android:textColor="@color/ds_dark_text"
+                        />
+
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            style="@style/Widget.DigiSafe.Card.Safe"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/ds_space_s">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="@dimen/ds_space_l">
+
+                <ImageView
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_check_circle"
+                    app:tint="@color/ds_safe_dark" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/ds_space_m"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Pesan ini aman"
+                        android:textAppearance="?attr/textAppearanceTitleSmall"
+                        android:textColor="@color/ds_safe_dark"
+                        />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:text="Dikirim dari nomor resmi dan tidak meminta data pribadi."
+                        android:textAppearance="?attr/textAppearanceBodyMedium"
+                        android:textColor="@color/ds_dark_text"
+                        />
+
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            style="@style/Widget.DigiSafe.Card.Danger"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/ds_space_s">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="@dimen/ds_space_l">
+
+                <ImageView
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_warning"
+                    app:tint="@color/ds_danger_dark" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/ds_space_m"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Waspada, pesan mencurigakan"
+                        android:textAppearance="?attr/textAppearanceTitleSmall"
+                        android:textColor="@color/ds_danger_dark"
+                        />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:text="Meminta kode OTP dan menjanjikan hadiah. Jangan dibalas."
+                        android:textAppearance="?attr/textAppearanceBodyMedium"
+                        android:textColor="@color/ds_dark_text"
+                        />
+
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/ds_space_xxl"
+                android:letterSpacing="0.08"
+                android:textAllCaps="true"
+                android:text="Ikon"
+                android:textAppearance="?attr/textAppearanceLabelMedium"
+                android:textColor="@color/ds_blue"
+                />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/ds_space_m"
+            android:text="Menu, tidak aktif (garis)"
+            android:textAppearance="?attr/textAppearanceBodySmall"
+            android:textColor="@color/ds_text_secondary"
+            />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/ds_space_s"
+                android:baselineAligned="false"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:weightSum="4">
+
+                <ImageView
+                    android:layout_width="28dp"
+                    android:layout_height="28dp"
+                    android:layout_weight="1"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_nav_home_outline"
+                    app:tint="@color/ds_text_secondary" />
+
+                <ImageView
+                    android:layout_width="28dp"
+                    android:layout_height="28dp"
+                    android:layout_weight="1"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_nav_learn_outline"
+                    app:tint="@color/ds_text_secondary" />
+
+                <ImageView
+                    android:layout_width="28dp"
+                    android:layout_height="28dp"
+                    android:layout_weight="1"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_nav_simulation_outline"
+                    app:tint="@color/ds_text_secondary" />
+
+                <ImageView
+                    android:layout_width="28dp"
+                    android:layout_height="28dp"
+                    android:layout_weight="1"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_nav_profile_outline"
+                    app:tint="@color/ds_text_secondary" />
+
+            </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/ds_space_s"
+            android:text="Menu, aktif (terisi)"
+            android:textAppearance="?attr/textAppearanceBodySmall"
+            android:textColor="@color/ds_text_secondary"
+            />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/ds_space_s"
+                android:baselineAligned="false"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:weightSum="4">
+
+                <ImageView
+                    android:layout_width="28dp"
+                    android:layout_height="28dp"
+                    android:layout_weight="1"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_nav_home_filled"
+                    app:tint="@color/ds_blue" />
+
+                <ImageView
+                    android:layout_width="28dp"
+                    android:layout_height="28dp"
+                    android:layout_weight="1"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_nav_learn_filled"
+                    app:tint="@color/ds_blue" />
+
+                <ImageView
+                    android:layout_width="28dp"
+                    android:layout_height="28dp"
+                    android:layout_weight="1"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_nav_simulation_filled"
+                    app:tint="@color/ds_blue" />
+
+                <ImageView
+                    android:layout_width="28dp"
+                    android:layout_height="28dp"
+                    android:layout_weight="1"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_nav_profile_filled"
+                    app:tint="@color/ds_blue" />
+
+            </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/ds_space_s"
+            android:text="Pendukung"
+            android:textAppearance="?attr/textAppearanceBodySmall"
+            android:textColor="@color/ds_text_secondary"
+            />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/ds_space_s"
+                android:baselineAligned="false"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:weightSum="4">
+
+                <ImageView
+                    android:layout_width="28dp"
+                    android:layout_height="28dp"
+                    android:layout_weight="1"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_lock"
+                    app:tint="@color/ds_dark_text" />
+
+                <ImageView
+                    android:layout_width="28dp"
+                    android:layout_height="28dp"
+                    android:layout_weight="1"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_check_circle"
+                    app:tint="@color/ds_safe" />
+
+                <ImageView
+                    android:layout_width="28dp"
+                    android:layout_height="28dp"
+                    android:layout_weight="1"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_warning"
+                    app:tint="@color/ds_danger" />
+
+                <ImageView
+                    android:layout_width="28dp"
+                    android:layout_height="28dp"
+                    android:layout_weight="1"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_chevron_right"
+                    app:tint="@color/ds_text_secondary" />
+
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/ds_space_xxl"
+                android:letterSpacing="0.08"
+                android:textAllCaps="true"
+                android:text="Tipografi"
+                android:textAppearance="?attr/textAppearanceLabelMedium"
+                android:textColor="@color/ds_blue"
+                />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/ds_space_m"
+            android:text="Judul halaman"
+            android:textAppearance="?attr/textAppearanceHeadlineSmall"
+            android:textColor="@color/ds_dark_text"
+            />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/ds_space_s"
+            android:text="Judul bagian"
+            android:textAppearance="?attr/textAppearanceTitleMedium"
+            android:textColor="@color/ds_dark_text"
+            />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/ds_space_s"
+            android:text="Teks bacaan memakai Plus Jakarta Sans agar nyaman dibaca dalam waktu lama."
+            android:textAppearance="?attr/textAppearanceBodyLarge"
+            android:textColor="@color/ds_dark_text"
+            />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/ds_space_s"
+            android:text="Label dan keterangan kecil"
+            android:textAppearance="?attr/textAppearanceLabelMedium"
+            android:textColor="@color/ds_text_secondary"
+            />
+
+    </LinearLayout>
+</ScrollView>

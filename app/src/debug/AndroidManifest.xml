@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ZIP 12B: hanya untuk build DEBUG (saat Anda menjalankan dari Android Studio).
+    Mengizinkan HTTP (tanpa https) ke server XAMPP lokal. Build release TIDAK memakai ini.
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application android:networkSecurityConfig="@xml/network_security_config" />
+
+</manifest>

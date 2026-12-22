@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ZIP 06: katalog dan detail materi -->
+    <string name="learn_catalog_subtitle">Pilih topik, baca materi singkatnya, lalu tandai yang sudah selesai.</string>
+    <string name="learn_progress_summary">%1$d dari %2$d materi selesai</string>
+    <string name="learn_search_hint">Cari materi</string>
+    <string name="learn_filter_all">Semua</string>
+    <string name="learn_all_desc">Menampilkan materi dari semua kategori.</string>
+    <string name="learn_empty_title">Materi tidak ditemukan</string>
+    <string name="learn_empty_body">Coba kata kunci lain, atau pilih kategori Semua.</string>
+
+    <string name="material_meta">%1$d menit baca</string>
+    <string name="material_meta_done">%1$d menit baca · Selesai</string>
+    <string name="material_read_time">Estimasi baca %1$d menit</string>
+
+    <string name="material_detail_label">Detail materi</string>
+    <string name="material_back_description">Kembali ke daftar materi</string>
+    <string name="material_done_badge">Selesai</string>
+    <string name="material_example_title">Contoh kasus sehari-hari</string>
+    <string name="material_tips_title">Tips pencegahan</string>
+    <string name="material_recap_title">Ringkasan</string>
+    <string name="material_mark_done">Tandai selesai dibaca</string>
+    <string name="material_unmark">Batalkan tanda selesai</string>
+    <string name="material_related_title">Materi lain di kategori ini</string>
+</resources>

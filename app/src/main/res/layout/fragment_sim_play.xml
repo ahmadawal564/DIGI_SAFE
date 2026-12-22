@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/scroll_play"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clipToPadding="false"
+    android:fillViewport="true"
+    android:scrollbars="none">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingTop="@dimen/ds_space_l"
+        android:paddingBottom="@dimen/ds_space_xxl">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/ds_space_m"
+            android:layout_marginEnd="@dimen/ds_screen_padding"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageButton
+                android:id="@+id/button_close"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="@string/sim_close_description"
+                android:padding="12dp"
+                android:src="@drawable/ic_close"
+                app:tint="@color/ds_dark_text" />
+
+            <TextView
+                android:id="@+id/text_title"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/ds_space_s"
+                android:layout_weight="1"
+                android:textAppearance="?attr/textAppearanceTitleMedium"
+                android:textColor="@color/ds_dark_text" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/text_step_number"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/ds_screen_padding"
+            android:layout_marginTop="@dimen/ds_space_m"
+            android:layout_marginEnd="@dimen/ds_screen_padding"
+            android:textAppearance="?attr/textAppearanceLabelLarge"
+            android:textColor="@color/ds_blue" />
+
+        <com.google.android.material.progressindicator.LinearProgressIndicator
+            android:id="@+id/progress_step"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/ds_screen_padding"
+            android:layout_marginTop="@dimen/ds_space_s"
+            android:layout_marginEnd="@dimen/ds_screen_padding"
+            android:max="100"
+            app:indicatorColor="@color/ds_blue"
+            app:trackColor="@color/ds_light_blue"
+            app:trackCornerRadius="4dp"
+            app:trackThickness="8dp" />
+
+        <!-- Ilustrasi pendukung (ZIP 10) -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/card_illustration"
+            style="@style/Widget.DigiSafe.Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/ds_screen_padding"
+            android:layout_marginTop="@dimen/ds_space_l"
+            android:layout_marginEnd="@dimen/ds_screen_padding"
+            android:visibility="gone"
+            app:cardBackgroundColor="@color/ds_light_blue"
+            app:strokeWidth="0dp">
+
+            <ImageView
+                android:id="@+id/image_illustration"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:adjustViewBounds="true"
+                android:maxHeight="260dp"
+                android:scaleType="fitCenter" />
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Latar kejadian: hanya pada tahap pertama -->
+        <TextView
+            android:id="@+id/text_intro"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/ds_screen_padding"
+            android:layout_marginTop="@dimen/ds_space_l"
+            android:layout_marginEnd="@dimen/ds_screen_padding"
+            android:background="@drawable/bg_tile_blue"
+            android:lineSpacingExtra="2dp"
+            android:padding="@dimen/ds_space_m"
+            android:textAppearance="?attr/textAppearanceBodyMedium"
+            android:textColor="@color/ds_dark_text" />
+
+        <!-- Pesan, telepon, atau notifikasi tiruan -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/card_message"
+            style="@style/Widget.DigiSafe.Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/ds_screen_padding"
+            android:layout_marginTop="@dimen/ds_space_m"
+            android:layout_marginEnd="@dimen/ds_screen_padding">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="@dimen/ds_space_l">
+
+                <TextView
+                    android:id="@+id/text_channel"
+                    style="@style/Widget.DigiSafe.Badge.Blue"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+
+                <TextView
+                    android:id="@+id/text_sender"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/ds_space_s"
+                    android:textAppearance="?attr/textAppearanceTitleSmall"
+                    android:textColor="@color/ds_dark_text" />
+
+                <TextView
+                    android:id="@+id/text_message"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/ds_space_s"
+                    android:background="@drawable/bg_tile_blue"
+                    android:lineSpacingExtra="2dp"
+                    android:padding="@dimen/ds_space_m"
+                    android:textAppearance="?attr/textAppearanceBodyMedium"
+                    android:textColor="@color/ds_dark_text" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <TextView
+            android:id="@+id/text_situation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/ds_screen_padding"
+            android:layout_marginTop="@dimen/ds_space_l"
+            android:layout_marginEnd="@dimen/ds_screen_padding"
+            android:lineSpacingExtra="3dp"
+            android:textAppearance="?attr/textAppearanceBodyLarge"
+            android:textColor="@color/ds_text_secondary" />
+
+        <TextView
+            android:id="@+id/text_question"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/ds_screen_padding"
+            android:layout_marginTop="@dimen/ds_space_m"
+            android:layout_marginEnd="@dimen/ds_screen_padding"
+            android:lineSpacingExtra="3dp"
+            android:textAppearance="?attr/textAppearanceTitleLarge"
+            android:textColor="@color/ds_dark_text" />
+
+        <TextView
+            android:id="@+id/text_hint"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/ds_screen_padding"
+            android:layout_marginTop="@dimen/ds_space_xs"
+            android:layout_marginEnd="@dimen/ds_screen_padding"
+            android:text="@string/sim_choose_hint"
+            android:textAppearance="?attr/textAppearanceBodySmall"
+            android:textColor="@color/ds_text_secondary" />
+
+        <LinearLayout
+            android:id="@+id/container_options"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/ds_screen_padding"
+            android:layout_marginTop="@dimen/ds_space_s"
+            android:layout_marginEnd="@dimen/ds_screen_padding"
+            android:orientation="vertical" />
+
+        <!-- Respons setelah memilih -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/card_feedback"
+            style="@style/Widget.DigiSafe.Card.Info"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/ds_screen_padding"
+            android:layout_marginTop="@dimen/ds_space_l"
+            android:layout_marginEnd="@dimen/ds_screen_padding"
+            android:visibility="gone">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="@dimen/ds_space_l">
+
+                <TextView
+                    android:id="@+id/badge_safe"
+                    style="@style/Widget.DigiSafe.Badge.Safe"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/sim_level_safe"
+                    android:visibility="gone" />
+
+                <TextView
+                    android:id="@+id/badge_fair"
+                    style="@style/Widget.DigiSafe.Badge.Blue"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/sim_level_fair"
+                    android:visibility="gone" />
+
+                <TextView
+                    android:id="@+id/badge_risky"
+                    style="@style/Widget.DigiSafe.Badge.Danger"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/sim_level_risky"
+                    android:visibility="gone" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/ds_space_m"
+                    android:text="@string/sim_feedback_title"
+                    android:textAppearance="?attr/textAppearanceLabelLarge"
+                    android:textColor="@color/ds_blue" />
+
+                <TextView
+                    android:id="@+id/text_response"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:lineSpacingExtra="2dp"
+                    android:textAppearance="?attr/textAppearanceBodyMedium"
+                    android:textColor="@color/ds_dark_text" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/ds_space_m"
+                    android:text="@string/sim_why_title"
+                    android:textAppearance="?attr/textAppearanceLabelLarge"
+                    android:textColor="@color/ds_blue" />
+
+                <TextView
+                    android:id="@+id/text_explanation"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:lineSpacingExtra="2dp"
+                    android:textAppearance="?attr/textAppearanceBodyMedium"
+                    android:textColor="@color/ds_dark_text" />
+
+                <TextView
+                    android:id="@+id/text_safest"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/ds_space_m"
+                    android:lineSpacingExtra="2dp"
+                    android:textAppearance="?attr/textAppearanceBodyMedium"
+                    android:textColor="@color/ds_safe_dark"
+                    android:visibility="gone" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/button_next"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/ds_screen_padding"
+            android:layout_marginTop="@dimen/ds_space_l"
+            android:layout_marginEnd="@dimen/ds_screen_padding"
+            android:text="@string/sim_next"
+            android:visibility="gone" />
+
+    </LinearLayout>
+</ScrollView>

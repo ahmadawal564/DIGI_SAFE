@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clipToPadding="false"
+    android:fillViewport="true"
+    android:scrollbars="none">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingTop="@dimen/ds_space_l"
+        android:paddingBottom="@dimen/ds_space_xxl">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/ds_space_m"
+            android:layout_marginEnd="@dimen/ds_screen_padding"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageButton
+                android:id="@+id/button_back"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="@string/history_back_description"
+                android:padding="12dp"
+                android:src="@drawable/ic_arrow_back"
+                app:tint="@color/ds_dark_text" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/ds_space_s"
+                android:layout_weight="1"
+                android:text="@string/history_title"
+                android:textAppearance="?attr/textAppearanceTitleMedium"
+                android:textColor="@color/ds_blue" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/ds_screen_padding"
+            android:layout_marginEnd="@dimen/ds_screen_padding"
+            android:layout_marginTop="@dimen/ds_space_s"
+            android:text="@string/history_subtitle"
+            android:textAppearance="?attr/textAppearanceBodyLarge"
+            android:textColor="@color/ds_text_secondary" />
+
+        <TextView
+            android:id="@+id/text_summary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/ds_screen_padding"
+            android:layout_marginEnd="@dimen/ds_screen_padding"
+            android:layout_marginTop="@dimen/ds_space_l"
+            android:textAppearance="?attr/textAppearanceTitleSmall"
+            android:textColor="@color/ds_dark_text" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/ds_screen_padding"
+            android:layout_marginEnd="@dimen/ds_screen_padding"
+            android:layout_marginTop="2dp"
+            android:text="@string/history_storage_note"
+            android:textAppearance="?attr/textAppearanceBodySmall"
+            android:textColor="@color/ds_text_secondary" />
+
+        <LinearLayout
+            android:id="@+id/container_history"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/ds_screen_padding"
+            android:layout_marginTop="@dimen/ds_space_s"
+            android:layout_marginEnd="@dimen/ds_screen_padding"
+            android:orientation="vertical" />
+
+        <LinearLayout
+            android:id="@+id/group_empty"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/ds_screen_padding"
+            android:layout_marginTop="@dimen/ds_space_xl"
+            android:layout_marginEnd="@dimen/ds_screen_padding"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="@string/history_empty_title"
+                android:textAppearance="?attr/textAppearanceTitleMedium"
+                android:textColor="@color/ds_dark_text" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/ds_space_xs"
+                android:gravity="center"
+                android:text="@string/history_empty_body"
+                android:textAppearance="?attr/textAppearanceBodyMedium"
+                android:textColor="@color/ds_text_secondary" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

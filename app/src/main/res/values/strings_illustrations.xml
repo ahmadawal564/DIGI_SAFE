@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ZIP 10: teks alternatif ilustrasi (dibacakan TalkBack) -->
+    <string name="illus_alt_materi_phishing_1">Ilustrasi: sebuah ponsel menerima pesan mencurigakan yang berfungsi sebagai umpan, sementara kail menarik kartu data pribadi. Umpan phishing bisa datang lewat surel, pesan, atau situs web.</string>
+    <string name="illus_alt_materi_phishing_2">Ilustrasi: sebuah surel dengan empat bagian bertanda merah: pengirim yang janggal, desakan waktu, tautan mencurigakan, dan permintaan kode OTP.</string>
+    <string name="illus_alt_materi_phishing_3">Ilustrasi alur empat langkah jika terlanjur menekan tautan phishing: tutup halaman, ganti kata sandi, hubungi bank atau layanan terkait, lalu laporkan.</string>
+    <string name="illus_alt_materi_akun_1">Ilustrasi: kata sandi ditambah kode dari ponsel menghasilkan perisai bertanda centang, yaitu akun yang lebih aman dengan verifikasi dua langkah.</string>
+    <string name="illus_alt_materi_akun_2">Ilustrasi tiga kebiasaan: ponsel yang dikunci dengan sidik jari (aman), Wi-Fi publik yang berisiko, dan keluar dari akun di komputer bersama (aman).</string>
+    <string name="illus_alt_materi_akun_3">Ilustrasi: peringatan masuk dari lokasi asing di sebelah kiri, dan tiga langkah pemulihan di sebelah kanan: ganti kata sandi, keluarkan perangkat asing, aktifkan verifikasi dua langkah.</string>
+    <string name="illus_alt_materi_data_1">Ilustrasi: sebuah kartu identitas di tengah dikelilingi jenis data pribadi, yaitu nomor ponsel, lokasi, surel, sidik jari, data keuangan, dan tanggal lahir.</string>
+    <string name="illus_alt_materi_data_2">Ilustrasi: unggahan publik yang memperlihatkan rumah dan lokasi di sebelah kiri, dan pengaturan privasi dengan tombol geser di sebelah kanan.</string>
+    <string name="illus_alt_materi_data_3">Ilustrasi: kartu identitas dengan nomor ditutup dan watermark miring, serta daftar izin aplikasi yang hanya sebagian diaktifkan.</string>
+    <string name="illus_alt_materi_password_1">Ilustrasi tiga kata sandi dengan meteran kekuatan: pendek (lemah), sedang, dan panjang (kuat).</string>
+    <string name="illus_alt_materi_password_2">Ilustrasi: empat kata acak membentuk passphrase, dan sandi berbeda untuk tiap akun disimpan di dalam brankas pengelola kata sandi.</string>
+    <string name="illus_alt_materi_password_3">Ilustrasi empat kesalahan umum: satu kunci untuk banyak akun, membagikan sandi lewat chat, menempel catatan sandi di layar, dan menyimpan sandi otomatis di komputer umum.</string>
+    <string name="illus_alt_materi_penipuan_1">Ilustrasi: panggilan telepon dari nomor tak dikenal yang meminta kode OTP (dilarang), dan chat darurat yang meminta uang.</string>
+    <string name="illus_alt_materi_penipuan_2">Ilustrasi: barang dengan diskon terlalu besar dan ajakan pindah ke rekening pribadi, di samping grafik investasi yang naik tajam disertai tanda bahaya.</string>
+    <string name="illus_alt_materi_penipuan_3">Ilustrasi alur: pesan berantai, diperiksa lewat situs resmi dengan kaca pembesar, lalu dilaporkan lewat bendera laporan atau telepon layanan.</string>
+    <string name="illus_alt_sim_phishing_sms">Ilustrasi: ponsel menerima SMS tentang paket dengan tautan, dan paket dengan tanda biaya tambahan yang meminta Anda menekan tautan.</string>
+    <string name="illus_alt_sim_phishing_email">Ilustrasi: laptop menampilkan surel dari pengirim mencurigakan dengan lampiran berkas zip, dan tanda silang pada surel tersebut.</string>
+    <string name="illus_alt_sim_otp_login">Ilustrasi: notifikasi percobaan masuk dari lokasi asing, kolom enam digit kode OTP, dan sosok penipu yang tidak boleh diberi kode.</string>
+    <string name="illus_alt_sim_otp_call">Ilustrasi: sosok penipu menelepon dan meminta enam digit kode OTP, ditandai rambu berhenti.</string>
+    <string name="illus_alt_sim_wifi_cafe">Ilustrasi: secangkir kopi dan daftar jaringan Wi-Fi kafe: satu jaringan terkunci (lebih aman) dan dua jaringan terbuka bertanda peringatan.</string>
+    <string name="illus_alt_sim_wifi_portal">Ilustrasi: layar laptop berisi halaman masuk Wi-Fi palsu yang meminta identitas dan kode, dengan tanda peringatan di sampingnya.</string>
+    <string name="illus_alt_sim_palsu_teman">Ilustrasi: profil asli bertanda centang di samping profil palsu bertanda silang, dengan pesan meminta uang, dan langkah memastikan lewat telepon.</string>
+    <string name="illus_alt_sim_palsu_penjual">Ilustrasi: barang dengan harga sangat murah, penjual yang mengajak transaksi lewat rekening pribadi di luar aplikasi, dan bendera tanda bahaya.</string>
+    <string name="illus_alt_sim_data_sosmed">Ilustrasi: unggahan media sosial berisi foto tiket berkode batang dan lokasi, dengan garis merah yang membocorkan data ke sosok tak dikenal.</string>
+    <string name="illus_alt_sim_data_ktp">Ilustrasi: obrolan dengan perekrut yang meminta kartu identitas dan foto swafoto, ditandai segitiga peringatan.</string>
+</resources>

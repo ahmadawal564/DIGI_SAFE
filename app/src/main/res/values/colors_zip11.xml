@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ZIP 11: warna aksen. Biru tetap warna utama; ungu, oranye, hijau dipakai secukupnya. -->
+    <color name="ds_purple">#6D4FE8</color>
+    <color name="ds_purple_dark">#4F37C0</color>
+    <color name="ds_purple_container">#EFEBFF</color>
+    <color name="ds_orange">#E8821A</color>
+    <color name="ds_orange_dark">#9A5200</color>
+    <color name="ds_orange_container">#FFF1E0</color>
+    <!-- Jalur progres putih transparan di atas kartu biru -->
+    <color name="ds_white_20">#33FFFFFF</color>
+    <color name="ds_white_70">#B3FFFFFF</color>
+    <color name="ds_banner_blue">#D9E8FD</color>
+    <color name="ds_shadow_blue">#331769D2</color>
+</resources>

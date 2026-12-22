@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Logo untuk splash screen. Kanvas 288dp; perisai dijaga tetap di dalam
+    lingkaran 192dp supaya tidak terpotong oleh splash screen Android 12+.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="288dp"
+    android:height="288dp"
+    android:viewportWidth="288"
+    android:viewportHeight="288">
+    <group
+        android:scaleX="3.4"
+        android:scaleY="3.4"
+        android:translateX="62.4"
+        android:translateY="62.4">
+        <path
+            android:fillColor="@color/ds_blue"
+            android:pathData="M24,4 L8,10 V22 C8,32.5 14.6,40.6 24,44 Z" />
+        <path
+            android:fillColor="@color/ds_blue_dark"
+            android:pathData="M24,4 L40,10 V22 C40,32.5 33.4,40.6 24,44 Z" />
+        <path
+            android:fillColor="@color/white"
+            android:pathData="M18,22 V18.5 A6,6 0 0 1 30,18.5 V22 H27 V18.5 A3,3 0 0 0 21,18.5 V22 Z" />
+        <path
+            android:fillColor="@color/white"
+            android:pathData="M16,24.5 A2.5,2.5 0 0 1 18.5,22 H29.5 A2.5,2.5 0 0 1 32,24.5 V31.5 A2.5,2.5 0 0 1 29.5,34 H18.5 A2.5,2.5 0 0 1 16,31.5 Z" />
+        <path
+            android:fillColor="@color/ds_blue"
+            android:pathData="M24,25.7 A1.9,1.9 0 0 1 25.55,28.7 L26,32 H22 L22.45,28.7 A1.9,1.9 0 0 1 24,25.7 Z" />
+    </group>
+</vector>

@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clipToPadding="false"
+    android:fillViewport="true"
+    android:scrollbars="none">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingTop="@dimen/ds_space_l"
+        android:paddingBottom="@dimen/ds_space_xxl">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/ds_space_m"
+            android:layout_marginEnd="@dimen/ds_screen_padding"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageButton
+                android:id="@+id/button_close"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="@string/quiz_close_description"
+                android:padding="12dp"
+                android:src="@drawable/ic_close"
+                app:tint="@color/ds_dark_text" />
+
+            <TextView
+                android:id="@+id/text_quiz_title"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/ds_space_s"
+                android:layout_weight="1"
+                android:textAppearance="?attr/textAppearanceTitleMedium"
+                android:textColor="@color/ds_dark_text" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/text_question_number"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/ds_screen_padding"
+            android:layout_marginEnd="@dimen/ds_screen_padding"
+            android:layout_marginTop="@dimen/ds_space_m"
+            android:textAppearance="?attr/textAppearanceLabelLarge"
+            android:textColor="@color/ds_blue" />
+
+        <com.google.android.material.progressindicator.LinearProgressIndicator
+            android:id="@+id/progress_quiz"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/ds_screen_padding"
+            android:layout_marginTop="@dimen/ds_space_s"
+            android:layout_marginEnd="@dimen/ds_screen_padding"
+            android:max="100"
+            app:indicatorColor="@color/ds_blue"
+            app:trackColor="@color/ds_light_blue"
+            app:trackCornerRadius="4dp"
+            app:trackThickness="8dp" />
+
+        <TextView
+            android:id="@+id/text_question"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/ds_screen_padding"
+            android:layout_marginEnd="@dimen/ds_screen_padding"
+            android:layout_marginTop="@dimen/ds_space_xl"
+            android:lineSpacingExtra="3dp"
+            android:textAppearance="?attr/textAppearanceTitleLarge"
+            android:textColor="@color/ds_dark_text" />
+
+        <LinearLayout
+            android:id="@+id/container_options"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/ds_screen_padding"
+            android:layout_marginTop="@dimen/ds_space_s"
+            android:layout_marginEnd="@dimen/ds_screen_padding"
+            android:orientation="vertical" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/ds_screen_padding"
+            android:layout_marginTop="@dimen/ds_space_xl"
+            android:layout_marginEnd="@dimen/ds_screen_padding"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/button_prev"
+                style="@style/Widget.DigiSafe.Button.Secondary"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="6dp"
+                android:layout_weight="1"
+                android:text="@string/quiz_previous" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/button_next"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:layout_weight="1"
+                android:text="@string/quiz_next" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

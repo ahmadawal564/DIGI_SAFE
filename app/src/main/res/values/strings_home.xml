@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ZIP 05: Dashboard Beranda -->
+    <string name="dash_greeting">Halo, %1$s!</string>
+    <string name="dash_greeting_fallback">Halo!</string>
+    <string name="dash_subtitle">Yuk lanjut belajar keamanan digital hari ini.</string>
+    <string name="dash_avatar_description">Buka profil</string>
+    <string name="dash_avatar_fallback">D</string>
+
+    <string name="dash_progress_label">Progres belajar</string>
+    <string name="dash_demo_badge">Di perangkat ini</string>
+    <string name="dash_progress_percent">%1$d%%</string>
+    <string name="dash_progress_summary">%1$d dari %2$d materi selesai</string>
+    <string name="dash_progress_note">Progres dihitung dari materi yang kamu tandai selesai dan hanya tersimpan di perangkat ini, belum di server.</string>
+
+    <string name="dash_quick_title">Akses cepat</string>
+    <string name="dash_quick_simulation_title">Simulasi</string>
+    <string name="dash_quick_simulation_body">Latih mengenali pesan palsu</string>
+    <string name="dash_quick_learn_title">Belajar dan Kuis</string>
+    <string name="dash_quick_learn_body">Materi dan latihan soal</string>
+
+    <string name="dash_categories_title">Kategori materi</string>
+    <string name="dash_categories_subtitle">Pilih topik yang ingin kamu pelajari.</string>
+    <string name="dash_category_progress">%1$d dari %2$d materi</string>
+
+    <string name="dash_materials_title">Materi rekomendasi</string>
+    <string name="dash_materials_subtitle">Pilihan awal untuk mulai belajar.</string>
+    <string name="dash_material_open">Buka materi</string>
+</resources>

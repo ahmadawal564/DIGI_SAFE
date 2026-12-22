@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+   Aturan backup cloud dan pindah perangkat (API 31 ke atas).
+   Lihat https://developer.android.com/about/versions/12/backup-restore#xml-changes
+   ZIP 12B: token login (DataStore) tidak boleh ikut backup maupun dipindah ke perangkat lain.
+-->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="file" path="datastore/" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="file" path="datastore/" />
+    </device-transfer>
+</data-extraction-rules>

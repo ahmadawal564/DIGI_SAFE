@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ================= TOMBOL ================= -->
+    <!-- Tombol utama: biru penuh, tanpa bayangan, mengecil sedikit saat ditekan -->
+    <style name="Widget.DigiSafe.Button.Primary" parent="Widget.Material3.Button">
+        <item name="android:minHeight">@dimen/ds_button_height</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="cornerRadius">@dimen/ds_radius_control</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:stateListAnimator">@animator/ds_press_scale</item>
+    </style>
+
+    <!-- Tombol sekunder: biru muda dengan teks biru tua -->
+    <style name="Widget.DigiSafe.Button.Secondary" parent="Widget.Material3.Button.TonalButton">
+        <item name="android:minHeight">@dimen/ds_button_height</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="cornerRadius">@dimen/ds_radius_control</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:stateListAnimator">@animator/ds_press_scale</item>
+    </style>
+
+    <!-- ================= KOLOM INPUT ================= -->
+    <style name="Widget.DigiSafe.TextInputLayout" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">@dimen/ds_radius_control</item>
+        <item name="boxCornerRadiusTopEnd">@dimen/ds_radius_control</item>
+        <item name="boxCornerRadiusBottomStart">@dimen/ds_radius_control</item>
+        <item name="boxCornerRadiusBottomEnd">@dimen/ds_radius_control</item>
+        <item name="boxStrokeColor">@color/ds_input_stroke_selector</item>
+        <item name="boxStrokeWidth">1dp</item>
+        <item name="boxStrokeWidthFocused">2dp</item>
+    </style>
+
+    <!-- ================= KARTU ================= -->
+    <!-- Kartu dasar: putih, garis tipis, tanpa bayangan -->
+    <style name="Widget.DigiSafe.Card" parent="Widget.Material3.CardView.Outlined">
+        <item name="cardBackgroundColor">@color/white</item>
+        <item name="cardCornerRadius">@dimen/ds_radius_card</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeColor">@color/ds_outline</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="android:stateListAnimator">@animator/ds_press_scale</item>
+    </style>
+
+    <!-- Kartu informasi -->
+    <style name="Widget.DigiSafe.Card.Info">
+        <item name="cardBackgroundColor">@color/ds_light_blue</item>
+        <item name="strokeWidth">0dp</item>
+    </style>
+
+    <!-- Kartu status aman / benar -->
+    <style name="Widget.DigiSafe.Card.Safe">
+        <item name="cardBackgroundColor">@color/ds_safe_container</item>
+        <item name="strokeWidth">0dp</item>
+    </style>
+
+    <!-- Kartu status bahaya / salah -->
+    <style name="Widget.DigiSafe.Card.Danger">
+        <item name="cardBackgroundColor">@color/ds_danger_container</item>
+        <item name="strokeWidth">0dp</item>
+    </style>
+
+    <!-- ================= LABEL / BADGE ================= -->
+    <style name="Widget.DigiSafe.Badge" parent="@android:style/Widget.TextView">
+        <item name="android:textAppearance">@style/TextAppearance.DigiSafe.LabelSmall</item>
+        <item name="android:textColor">@color/ds_text_secondary</item>
+        <item name="android:background">@drawable/bg_badge_neutral</item>
+        <item name="android:paddingStart">10dp</item>
+        <item name="android:paddingEnd">10dp</item>
+        <item name="android:paddingTop">4dp</item>
+        <item name="android:paddingBottom">4dp</item>
+    </style>
+
+    <style name="Widget.DigiSafe.Badge.Blue">
+        <item name="android:textColor">@color/ds_blue_dark</item>
+        <item name="android:background">@drawable/bg_badge_blue</item>
+    </style>
+
+    <style name="Widget.DigiSafe.Badge.Safe">
+        <item name="android:textColor">@color/ds_safe_dark</item>
+        <item name="android:background">@drawable/bg_badge_safe</item>
+    </style>
+
+    <style name="Widget.DigiSafe.Badge.Danger">
+        <item name="android:textColor">@color/ds_danger_dark</item>
+        <item name="android:background">@drawable/bg_badge_danger</item>
+    </style>
+
+    <!-- ================= BOTTOM NAVIGATION ================= -->
+    <style name="Widget.DigiSafe.BottomNavigation" parent="Widget.Material3.BottomNavigationView">
+        <item name="backgroundTint">@color/white</item>
+        <item name="android:elevation">0dp</item>
+        <item name="itemIconTint">@color/ds_nav_item</item>
+        <item name="itemTextColor">@color/ds_nav_item</item>
+        <item name="itemTextAppearanceActive">@style/TextAppearance.DigiSafe.NavLabelActive</item>
+        <item name="itemTextAppearanceInactive">@style/TextAppearance.DigiSafe.NavLabelInactive</item>
+        <item name="labelVisibilityMode">labeled</item>
+    </style>
+
+    <style name="TextAppearance.DigiSafe.NavLabelActive" parent="TextAppearance.DigiSafe.LabelMedium">
+        <item name="android:fontFamily">@font/plus_jakarta_sans_semibold</item>
+        <item name="fontFamily">@font/plus_jakarta_sans_semibold</item>
+    </style>
+
+    <style name="TextAppearance.DigiSafe.NavLabelInactive" parent="TextAppearance.DigiSafe.LabelMedium" />
+
+</resources>

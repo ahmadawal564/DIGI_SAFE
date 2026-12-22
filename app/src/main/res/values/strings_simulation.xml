@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ZIP 09: Simulasi kasus interaktif (judul dan subjudul halaman memakai simulation_title dan simulation_subtitle) -->
+    <string name="sim_summary">%1$d dari %2$d skenario sudah dicoba</string>
+    <string name="sim_storage_note">Hasil simulasi disimpan di perangkat ini, terpisah untuk setiap akun. Bukan database online. Semua kasus memakai data rekaan.</string>
+    <string name="sim_history_button">Riwayat</string>
+    <string name="sim_recap_button">Rekap</string>
+    <string name="sim_filter_all">Semua</string>
+    <string name="sim_meta">Tingkat %1$s · %2$d tahap</string>
+    <string name="sim_status_new">Belum dicoba</string>
+    <string name="sim_status_done">Sudah dicoba</string>
+    <string name="sim_best_info">Skor terbaik %1$d · %2$d kali selesai</string>
+    <string name="sim_start">Mulai</string>
+    <string name="sim_retry">Ulangi</string>
+
+    <!-- Pengerjaan -->
+    <string name="sim_step_number">Tahap %1$d dari %2$d</string>
+    <string name="sim_intro_label">Latar kejadian</string>
+    <string name="sim_next">Lanjut ke tahap berikutnya</string>
+    <string name="sim_see_result">Lihat hasil</string>
+    <string name="sim_close_description">Tutup simulasi</string>
+    <string name="sim_exit_title">Keluar dari simulasi?</string>
+    <string name="sim_exit_message">Keputusanmu belum selesai dan tidak akan disimpan jika kamu keluar sekarang.</string>
+    <string name="sim_exit_stay">Lanjutkan</string>
+    <string name="sim_exit_leave">Keluar</string>
+    <string name="sim_feedback_title">Yang terjadi</string>
+    <string name="sim_why_title">Mengapa begitu?</string>
+    <string name="sim_safest">Tindakan paling aman: %1$s</string>
+    <string name="sim_level_safe">Keputusan aman</string>
+    <string name="sim_level_fair">Cukup aman</string>
+    <string name="sim_level_risky">Berisiko</string>
+    <string name="sim_choose_hint">Pilih satu tindakan. Keputusan tidak bisa diubah setelah dipilih.</string>
+
+    <!-- Hasil -->
+    <string name="sim_result_title">Hasil Simulasi</string>
+    <string name="sim_score_label">Skor akhir</string>
+    <string name="sim_counts">%1$d aman · %2$d cukup · %3$d berisiko</string>
+    <string name="sim_verdict_excellent_title">Sangat waspada</string>
+    <string name="sim_verdict_excellent_body">Keputusanmu hampir selalu tepat. Tetap teliti, karena modus penipuan terus berubah.</string>
+    <string name="sim_verdict_good_title">Cukup waspada</string>
+    <string name="sim_verdict_good_body">Sebagian besar keputusanmu baik. Pelajari tahap yang belum tepat agar lebih siap.</string>
+    <string name="sim_verdict_low_title">Perlu latihan</string>
+    <string name="sim_verdict_low_body">Beberapa keputusanmu masih berisiko. Baca penjelasannya, pelajari materinya, lalu coba lagi.</string>
+    <string name="sim_advice_title">Saran untukmu</string>
+    <string name="sim_advice_all_safe">Semua keputusanmu aman. Pertahankan kebiasaan memeriksa lewat jalur resmi, tidak membagikan OTP, dan tidak tergesa-gesa saat ada pesan yang mendesak.</string>
+    <string name="sim_advice_intro">Tindakan yang lebih aman pada tahap yang belum tepat:</string>
+    <string name="sim_advice_line">Tahap %1$d: %2$s</string>
+    <string name="sim_saved_note">Hasil ini sudah masuk ke Riwayat Simulasi akunmu.</string>
+    <string name="sim_retry_button">Ulangi Simulasi</string>
+    <string name="sim_back_catalog">Kembali ke Simulasi</string>
+    <string name="sim_review_title">Rincian keputusanmu</string>
+    <string name="sim_review_number">Tahap %1$d</string>
+    <string name="sim_review_yours">Pilihanmu: %1$s</string>
+    <string name="sim_review_response">Yang terjadi: %1$s</string>
+
+    <!-- Riwayat -->
+    <string name="sim_back_description">Kembali</string>
+    <string name="sim_history_title">Riwayat Simulasi</string>
+    <string name="sim_history_subtitle">Semua simulasi yang sudah kamu selesaikan, dari yang terbaru.</string>
+    <string name="sim_history_summary">%1$d simulasi selesai</string>
+    <string name="sim_history_empty_title">Belum ada riwayat simulasi</string>
+    <string name="sim_history_empty_body">Selesaikan satu simulasi dan hasilnya akan muncul di sini.</string>
+    <string name="sim_history_category_date">%1$s · %2$s</string>
+    <string name="sim_history_detail_title">Detail Riwayat Simulasi</string>
+    <string name="sim_history_unavailable">Riwayat ini tidak tersedia atau tidak cocok lagi dengan isi skenario.</string>
+
+    <!-- Rekap -->
+    <string name="sim_recap_title">Rekap Simulasi</string>
+    <string name="sim_recap_subtitle">Ringkasan semua simulasi yang sudah kamu selesaikan.</string>
+    <string name="sim_recap_label_total">Simulasi selesai</string>
+    <string name="sim_recap_label_done">Skenario dicoba</string>
+    <string name="sim_recap_label_average">Rata-rata skor</string>
+    <string name="sim_recap_label_best">Skor terbaik</string>
+    <string name="sim_recap_done_value">%1$d/%2$d</string>
+    <string name="sim_recap_top_title">Kategori paling dikuasai</string>
+    <string name="sim_recap_top_value">%1$s (rata-rata %2$d)</string>
+    <string name="sim_recap_top_none">Belum ada data</string>
+    <string name="sim_recap_safe_title">Keputusan aman</string>
+    <string name="sim_recap_bars_title">Rata-rata skor per kategori</string>
+    <string name="sim_recap_percent">%1$d%%</string>
+    <string name="sim_recap_none">-</string>
+    <string name="sim_recap_not_done">Belum</string>
+    <string name="sim_recap_empty_note">Belum ada simulasi yang selesai, jadi semua angka masih kosong.</string>
+    <string name="sim_recap_note">Rata-rata dihitung dari semua simulasi yang selesai. Kategori paling dikuasai adalah kategori dengan rata-rata tertinggi.</string>
+</resources>

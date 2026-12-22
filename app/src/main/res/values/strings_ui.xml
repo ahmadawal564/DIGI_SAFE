@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Bottom navigation -->
+    <string name="nav_home">Beranda</string>
+    <string name="nav_learn">Belajar</string>
+    <string name="nav_simulation">Simulasi</string>
+    <string name="nav_profile">Profil</string>
+
+    <!-- Placeholder: teks bersama -->
+    <string name="placeholder_badge">Segera hadir</string>
+    <string name="placeholder_note_title">Halaman ini masih kerangka</string>
+    <string name="placeholder_note_body">Isinya dikerjakan pada tahap berikutnya. Navigasi dan tampilan dasarnya sudah siap.</string>
+
+    <!-- Placeholder: Beranda -->
+    <string name="home_title">Halo, selamat datang</string>
+    <string name="home_subtitle">Ringkasan belajar, rekomendasi materi, dan tantangan harian akan tampil di sini.</string>
+    <string name="home_gallery_button">Buka katalog komponen</string>
+    <string name="home_gallery_hint">Sementara, hanya untuk menguji ZIP 02. Akan dihapus nanti.</string>
+
+    <!-- Placeholder: Belajar -->
+    <string name="learn_title">Belajar</string>
+    <string name="learn_subtitle">Delapan kategori materi keamanan digital beserta kuisnya akan tersedia di halaman ini.</string>
+
+    <!-- Placeholder: Simulasi -->
+    <string name="simulation_title">Simulasi</string>
+    <string name="simulation_subtitle">Latih dirimu mengenali pesan palsu lewat kasus interaktif yang aman.</string>
+
+    <!-- Placeholder: Profil -->
+    <string name="profile_title">Profil</string>
+    <string name="profile_subtitle">Informasi akun, progres belajar, dan pencapaianmu akan tampil di sini.</string>
+
+    <!-- Katalog komponen (sementara) -->
+    <string name="gallery_title">Katalog komponen</string>
+    <string name="gallery_back">Kembali</string>
+    <string name="gallery_error_sample">Format email belum benar</string>
+</resources>

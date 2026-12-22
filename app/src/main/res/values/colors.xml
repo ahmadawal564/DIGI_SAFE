@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Bawaan template (dipertahankan) -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- ===== Palet utama DIGI SAFE ===== -->
+    <color name="ds_blue">#1769D2</color>
+    <color name="ds_light_blue">#EAF2FF</color>
+    <color name="ds_dark_text">#172B4D</color>
+    <color name="ds_soft_gray">#F5F7FA</color>
+
+    <!-- ===== Turunan biru dan netral ===== -->
+    <!-- Biru lebih gelap: teks di atas ds_light_blue dan state ditekan -->
+    <color name="ds_blue_dark">#0F4A94</color>
+    <!-- Teks sekunder (kontras 5,4:1 di atas putih) -->
+    <color name="ds_text_secondary">#5B6B85</color>
+    <!-- Garis pemisah dan batas halus -->
+    <color name="ds_outline">#DFE5EE</color>
+
+    <!-- ===== Status aman / benar ===== -->
+    <!-- ds_safe: isian, ikon, dan teks besar. ds_safe_dark: teks kecil agar tetap terbaca -->
+    <color name="ds_safe">#1E8E5A</color>
+    <color name="ds_safe_dark">#14683F</color>
+    <color name="ds_safe_container">#E6F5EC</color>
+
+    <!-- ===== Status bahaya / salah ===== -->
+    <!-- ds_danger: isian, ikon, dan teks besar. ds_danger_dark: teks kecil agar tetap terbaca -->
+    <color name="ds_danger">#D64545</color>
+    <color name="ds_danger_dark">#A82E2E</color>
+    <color name="ds_danger_container">#FDECEC</color>
+
+</resources>

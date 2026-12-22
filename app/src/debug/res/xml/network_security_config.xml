@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ZIP 12B (khusus debug): HTTP biasa HANYA diizinkan ke alamat pengembangan di bawah ini.
+    Semua alamat lain tetap wajib https.
+      10.0.2.2   = laptop Anda, dilihat dari emulator Android Studio
+      Untuk HP asli: tambahkan satu baris <domain> berisi IP laptop Anda (contoh 192.168.1.10),
+      lalu samakan dengan ApiConfig.PHONE_BASE_URL.
+-->
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="false">10.0.2.2</domain>
+        <!-- <domain includeSubdomains="false">192.168.1.10</domain> -->
+    </domain-config>
+</network-security-config>

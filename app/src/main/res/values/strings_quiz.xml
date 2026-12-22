@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ZIP 07: Kuis interaktif -->
+    <string name="quiz_mode_materi">Materi</string>
+    <string name="quiz_mode_kuis">Kuis</string>
+
+    <string name="quiz_catalog_title">Kuis</string>
+    <string name="quiz_catalog_subtitle">Uji pemahamanmu. Setiap kategori punya satu kuis pilihan ganda.</string>
+    <string name="quiz_catalog_summary">%1$d dari %2$d kuis sudah dikerjakan</string>
+    <string name="quiz_question_count">%1$d pertanyaan</string>
+    <string name="quiz_status_new">Belum dikerjakan</string>
+    <string name="quiz_status_done">Sudah dikerjakan</string>
+    <string name="quiz_best_info">Nilai terbaik %1$d · dikerjakan %2$dx</string>
+    <string name="quiz_start">Mulai kuis</string>
+    <string name="quiz_retry">Ulangi kuis</string>
+    <string name="quiz_storage_note">Hasil kuis tersimpan di perangkat ini untuk akun yang sedang masuk, belum di server.</string>
+
+    <string name="quiz_close_description">Keluar dari kuis</string>
+    <string name="quiz_question_number">Pertanyaan %1$d dari %2$d</string>
+    <string name="quiz_previous">Sebelumnya</string>
+    <string name="quiz_next">Selanjutnya</string>
+    <string name="quiz_finish">Selesai</string>
+    <string name="quiz_unanswered_title">Masih ada yang belum dijawab</string>
+    <string name="quiz_unanswered_message">%1$d pertanyaan belum dijawab dan akan dihitung salah. Selesaikan kuis sekarang?</string>
+    <string name="quiz_unanswered_review">Periksa lagi</string>
+    <string name="quiz_unanswered_finish">Selesaikan</string>
+    <string name="quiz_exit_title">Keluar dari kuis?</string>
+    <string name="quiz_exit_message">Jawabanmu belum dinilai dan tidak akan disimpan.</string>
+    <string name="quiz_exit_stay">Lanjutkan kuis</string>
+    <string name="quiz_exit_leave">Keluar</string>
+
+    <string name="quiz_result_title">Hasil kuis</string>
+    <string name="quiz_score_label">Nilai</string>
+    <string name="quiz_result_counts">Benar %1$d · Salah %2$d</string>
+    <string name="quiz_verdict_excellent_title">Hebat!</string>
+    <string name="quiz_verdict_excellent_body">Pemahamanmu sudah sangat baik. Tetap waspada di dunia digital.</string>
+    <string name="quiz_verdict_good_title">Cukup baik</string>
+    <string name="quiz_verdict_good_body">Kamu sudah paham dasarnya. Baca pembahasan di bawah untuk menguatkan.</string>
+    <string name="quiz_verdict_low_title">Perlu belajar lagi</string>
+    <string name="quiz_verdict_low_body">Tidak apa-apa. Baca pembahasan dan materinya, lalu coba lagi.</string>
+    <string name="quiz_saved_first">Nilai pertamamu tersimpan di perangkat ini: %1$d</string>
+    <string name="quiz_saved_new_best">Nilai terbaik baru! Tersimpan di perangkat ini: %1$d</string>
+    <string name="quiz_saved_best">Nilai terbaikmu tetap %1$d (tersimpan di perangkat ini)</string>
+    <string name="quiz_review_title">Pembahasan</string>
+    <string name="quiz_review_number">Pertanyaan %1$d</string>
+    <string name="quiz_review_correct_badge">Benar</string>
+    <string name="quiz_review_wrong_badge">Salah</string>
+    <string name="quiz_review_blank_badge">Belum dijawab</string>
+    <string name="quiz_review_yours">Jawabanmu: %1$s</string>
+    <string name="quiz_review_correct">Jawaban benar: %1$s</string>
+    <string name="quiz_review_not_answered">belum dijawab</string>
+    <string name="quiz_retry_button">Ulangi Kuis</string>
+    <string name="quiz_back_catalog">Kembali ke Katalog Kuis</string>
+
+    <!-- Beranda -->
+    <string name="quiz_home_title">Uji pemahamanmu</string>
+    <string name="quiz_home_summary">%1$d dari %2$d kuis sudah dikerjakan</string>
+    <string name="quiz_home_button">Buka kuis</string>
+</resources>

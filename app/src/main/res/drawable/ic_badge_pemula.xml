@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ic_badge_pemula · ilustrasi DIGI SAFE ZIP 10 · fiktif, gambar buatan sendiri -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:fillColor="#0F4A94"
+        android:pathData="M24.0,3.0 C31.7,7.8 39.8,9.6 42.9,10.5 C42.9,27.2 37.2,40.4 24.0,47.0 C10.8,40.4 5.1,27.2 5.1,10.5 C8.2,9.6 16.3,7.8 24.0,3.0 Z" />
+    <path
+        android:fillColor="#1769D2"
+        android:pathData="M24.0,5.5 C30.6,9.7 37.7,11.2 40.3,12.0 C40.3,26.4 35.4,37.8 24.0,43.5 C12.6,37.8 7.7,26.4 7.7,12.0 C10.3,11.2 17.4,9.7 24.0,5.5 Z" />
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M24.0,34.0 L24.0,22.0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24.0,25.0 C15.0,25.0 14.0,17.0 15.0,15.0 C23.0,15.0 25.0,20.0 24.0,25.0 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24.0,22.0 C33.0,22.0 34.0,14.0 33.0,12.0 C25.0,12.0 23.0,17.0 24.0,22.0 Z" />
+</vector>

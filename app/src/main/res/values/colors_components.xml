@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        Warna tambahan untuk komponen UI (ZIP 02).
+        colors.xml dari ZIP 01 tidak diubah.
+    -->
+
+    <!-- Garis kolom input: kontras 3,2:1 di atas putih (syarat minimal komponen UI) -->
+    <color name="ds_input_stroke">#8190A8</color>
+
+    <!-- Turunan permukaan netral agar komponen Material tidak berwarna ungu bawaan -->
+    <color name="ds_surface_high">#EEF2F7</color>
+    <color name="ds_surface_highest">#E8EDF4</color>
+    <color name="ds_surface_dim">#E6EBF2</color>
+</resources>

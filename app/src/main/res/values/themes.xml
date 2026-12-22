@@ -1,0 +1,66 @@
+<resources>
+    <style name="Base.Theme.DIGISAFE" parent="Theme.Material3.Light.NoActionBar">
+
+        <!-- ===== Warna utama: biru ===== -->
+        <item name="colorPrimary">@color/ds_blue</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/ds_light_blue</item>
+        <item name="colorOnPrimaryContainer">@color/ds_blue_dark</item>
+
+        <!-- ===== Sekunder tetap satu keluarga biru ===== -->
+        <item name="colorSecondary">@color/ds_blue</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSecondaryContainer">@color/ds_light_blue</item>
+        <item name="colorOnSecondaryContainer">@color/ds_blue_dark</item>
+
+        <!-- ===== Latar dan permukaan: putih dominan ===== -->
+        <item name="android:colorBackground">@color/white</item>
+        <item name="colorOnBackground">@color/ds_dark_text</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="colorOnSurface">@color/ds_dark_text</item>
+        <item name="colorSurfaceVariant">@color/ds_soft_gray</item>
+        <item name="colorOnSurfaceVariant">@color/ds_text_secondary</item>
+        <item name="colorOutline">@color/ds_text_secondary</item>
+        <item name="colorOutlineVariant">@color/ds_outline</item>
+
+        <!-- Turunan permukaan netral (ZIP 02): mencegah komponen Material berwarna ungu bawaan -->
+        <item name="colorSurfaceContainerLowest">@color/white</item>
+        <item name="colorSurfaceContainerLow">@color/ds_soft_gray</item>
+        <item name="colorSurfaceContainer">@color/ds_soft_gray</item>
+        <item name="colorSurfaceContainerHigh">@color/ds_surface_high</item>
+        <item name="colorSurfaceContainerHighest">@color/ds_surface_highest</item>
+        <item name="colorSurfaceDim">@color/ds_surface_dim</item>
+        <item name="colorSurfaceBright">@color/white</item>
+
+        <!-- ===== Status bahaya / salah ===== -->
+        <item name="colorError">@color/ds_danger</item>
+        <item name="colorOnError">@color/white</item>
+        <item name="colorErrorContainer">@color/ds_danger_container</item>
+        <item name="colorOnErrorContainer">@color/ds_danger_dark</item>
+
+        <!-- ===== Tipografi: Plus Jakarta Sans ===== -->
+        <item name="android:fontFamily">@font/plus_jakarta_sans</item>
+        <item name="fontFamily">@font/plus_jakarta_sans</item>
+
+        <item name="textAppearanceHeadlineLarge">@style/TextAppearance.DigiSafe.HeadlineLarge</item>
+        <item name="textAppearanceHeadlineMedium">@style/TextAppearance.DigiSafe.HeadlineMedium</item>
+        <item name="textAppearanceHeadlineSmall">@style/TextAppearance.DigiSafe.HeadlineSmall</item>
+        <item name="textAppearanceTitleLarge">@style/TextAppearance.DigiSafe.TitleLarge</item>
+        <item name="textAppearanceTitleMedium">@style/TextAppearance.DigiSafe.TitleMedium</item>
+        <item name="textAppearanceTitleSmall">@style/TextAppearance.DigiSafe.TitleSmall</item>
+        <item name="textAppearanceBodyLarge">@style/TextAppearance.DigiSafe.BodyLarge</item>
+        <item name="textAppearanceBodyMedium">@style/TextAppearance.DigiSafe.BodyMedium</item>
+        <item name="textAppearanceBodySmall">@style/TextAppearance.DigiSafe.BodySmall</item>
+        <item name="textAppearanceLabelLarge">@style/TextAppearance.DigiSafe.LabelLarge</item>
+        <item name="textAppearanceLabelMedium">@style/TextAppearance.DigiSafe.LabelMedium</item>
+        <item name="textAppearanceLabelSmall">@style/TextAppearance.DigiSafe.LabelSmall</item>
+
+        <!-- ===== Gaya komponen DIGI SAFE (ZIP 02) ===== -->
+        <item name="materialButtonStyle">@style/Widget.DigiSafe.Button.Primary</item>
+        <item name="textInputStyle">@style/Widget.DigiSafe.TextInputLayout</item>
+        <item name="materialCardViewStyle">@style/Widget.DigiSafe.Card</item>
+        <item name="bottomNavigationStyle">@style/Widget.DigiSafe.BottomNavigation</item>
+    </style>
+
+    <style name="Theme.DIGISAFE" parent="Base.Theme.DIGISAFE" />
+</resources>

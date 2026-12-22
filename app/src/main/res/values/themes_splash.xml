@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        Tema saat aplikasi baru dibuka (hanya dipakai MainActivity).
+        Setelah splash selesai, installSplashScreen() otomatis memakai Theme.DIGISAFE.
+    -->
+    <style name="Theme.DIGISAFE.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/ds_light_blue</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_logo</item>
+        <item name="postSplashScreenTheme">@style/Theme.DIGISAFE</item>
+    </style>
+</resources>

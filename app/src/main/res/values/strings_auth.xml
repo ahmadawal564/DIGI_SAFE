@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ZIP 04: Login dan Registrasi (terhubung ke server sejak ZIP 12C) -->
+
+    <!-- Login -->
+    <string name="login_title">Masuk ke DIGI SAFE</string>
+    <string name="login_subtitle">Lanjutkan belajar keamanan digital dengan aman.</string>
+    <string name="auth_hint_email">Email</string>
+    <string name="auth_hint_password">Kata sandi</string>
+    <string name="auth_hint_name">Nama lengkap</string>
+    <string name="auth_hint_confirm_password">Ulangi kata sandi</string>
+    <string name="auth_password_helper">Minimal 8 karakter, kombinasi huruf dan angka.</string>
+    <string name="login_button">Masuk</string>
+    <string name="login_no_account">Belum punya akun?</string>
+    <string name="login_go_register">Buat akun baru</string>
+    <string name="login_registered_info">Akun berhasil dibuat di server. Silakan masuk.</string>
+
+    <!-- Registrasi -->
+    <string name="register_title">Buat akun baru</string>
+    <string name="register_subtitle">Daftar untuk mulai belajar mengenali ancaman digital.</string>
+    <string name="register_button">Daftar</string>
+    <string name="register_have_account">Sudah punya akun?</string>
+    <string name="register_go_login">Masuk</string>
+
+    <!-- Kartu info di halaman Masuk dan Daftar (ZIP 12C: teks kini sesuai kenyataan, nama string tetap) -->
+    <string name="auth_demo_title">Terhubung ke server</string>
+    <string name="auth_demo_body">Masuk dan daftar kini diproses oleh server DIGI SAFE. Kata sandi hanya dikirim untuk diperiksa dan tidak disimpan di perangkat ini. Progres, kuis, dan simulasi masih tersimpan di perangkat dan belum disinkronkan ke server.</string>
+
+    <!-- Pesan kesalahan validasi -->
+    <string name="auth_error_email_empty">Email wajib diisi</string>
+    <string name="auth_error_email_invalid">Format email belum benar, contoh: nama@email.com</string>
+    <string name="auth_error_password_empty">Kata sandi wajib diisi</string>
+    <string name="auth_error_password_short">Kata sandi minimal 8 karakter</string>
+    <string name="auth_error_password_long">Kata sandi maksimal 64 karakter</string>
+    <string name="auth_error_password_weak">Gunakan kombinasi huruf dan angka</string>
+    <string name="auth_error_name_empty">Nama wajib diisi</string>
+    <string name="auth_error_name_short">Nama minimal 2 karakter</string>
+    <string name="auth_error_name_long">Nama maksimal 50 karakter</string>
+    <string name="auth_error_confirm_empty">Ulangi kata sandi di sini</string>
+    <string name="auth_error_confirm_mismatch">Kata sandi tidak sama</string>
+
+    <!-- Profil: akun dan keluar -->
+    <string name="profile_account_label">Akun</string>
+    <string name="profile_account_demo_badge">Akun server</string>
+    <string name="profile_logout_button">Keluar</string>
+    <string name="profile_logout_dialog_title">Keluar dari akun?</string>
+    <string name="profile_logout_dialog_message">Kamu akan kembali ke halaman masuk.</string>
+    <string name="profile_logout_confirm">Keluar</string>
+    <string name="profile_logout_cancel">Batal</string>
+</resources>

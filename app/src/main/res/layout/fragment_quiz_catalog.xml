@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clipToPadding="false"
+    android:fillViewport="true"
+    android:scrollbars="none">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingTop="@dimen/ds_space_xl"
+        android:paddingBottom="@dimen/ds_space_xxl">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/ds_screen_padding"
+            android:layout_marginEnd="@dimen/ds_screen_padding"
+            android:layout_marginTop="0dp"
+            android:text="@string/app_name"
+            android:letterSpacing="0.08"
+            android:textAllCaps="true"
+            android:textAppearance="?attr/textAppearanceLabelMedium"
+            android:textColor="@color/ds_blue" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/ds_screen_padding"
+            android:layout_marginEnd="@dimen/ds_screen_padding"
+            android:layout_marginTop="@dimen/ds_space_xs"
+            android:text="@string/quiz_catalog_title"
+            android:textAppearance="?attr/textAppearanceHeadlineLarge"
+            android:textColor="@color/ds_dark_text" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/ds_screen_padding"
+            android:layout_marginEnd="@dimen/ds_screen_padding"
+            android:layout_marginTop="@dimen/ds_space_s"
+            android:text="@string/quiz_catalog_subtitle"
+            android:textAppearance="?attr/textAppearanceBodyLarge"
+            android:textColor="@color/ds_text_secondary" />
+
+        <!-- Tab Materi | Kuis -->
+        <com.google.android.material.chip.ChipGroup
+            android:id="@+id/chip_group_mode"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/ds_screen_padding"
+            android:layout_marginTop="@dimen/ds_space_l"
+            android:layout_marginEnd="@dimen/ds_screen_padding"
+            app:chipSpacingHorizontal="@dimen/ds_space_s"
+            app:selectionRequired="true"
+            app:singleSelection="true">
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_mode_materi"
+                style="@style/Widget.DigiSafe.Chip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:checkable="true"
+                android:text="@string/quiz_mode_materi" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_mode_kuis"
+                style="@style/Widget.DigiSafe.Chip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:checkable="true" android:checked="true"
+                android:text="@string/quiz_mode_kuis" />
+        </com.google.android.material.chip.ChipGroup>
+
+        <com.google.android.material.card.MaterialCardView
+            style="@style/Widget.DigiSafe.Card.Info"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/ds_screen_padding"
+            android:layout_marginTop="@dimen/ds_space_s"
+            android:layout_marginEnd="@dimen/ds_screen_padding">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="@dimen/ds_space_l">
+
+                <TextView
+                    android:id="@+id/text_quiz_summary"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textAppearance="?attr/textAppearanceTitleSmall"
+                    android:textColor="@color/ds_dark_text" />
+
+                <com.google.android.material.progressindicator.LinearProgressIndicator
+                    android:id="@+id/progress_quizzes"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/ds_space_s"
+                    android:max="100"
+                    app:indicatorColor="@color/ds_blue"
+                    app:trackColor="@color/white"
+                    app:trackCornerRadius="4dp"
+                    app:trackThickness="8dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/ds_space_s"
+                    android:text="@string/quiz_storage_note"
+                    android:textAppearance="?attr/textAppearanceBodySmall"
+                    android:textColor="@color/ds_text_secondary" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- ZIP 08: akses ke riwayat dan rekap -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/ds_screen_padding"
+            android:layout_marginTop="@dimen/ds_space_m"
+            android:layout_marginEnd="@dimen/ds_screen_padding"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/button_history"
+                style="@style/Widget.DigiSafe.Button.Secondary"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="6dp"
+                android:layout_weight="1"
+                android:text="@string/history_button" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/button_recap"
+                style="@style/Widget.DigiSafe.Button.Secondary"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:layout_weight="1"
+                android:text="@string/recap_button" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/container_quizzes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/ds_screen_padding"
+            android:layout_marginTop="@dimen/ds_space_s"
+            android:layout_marginEnd="@dimen/ds_screen_padding"
+            android:orientation="vertical" />
+
+    </LinearLayout>
+</ScrollView>

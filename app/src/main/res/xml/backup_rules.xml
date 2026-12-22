@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+   Aturan backup (API 30 ke bawah). Lihat https://developer.android.com/guide/topics/data/autobackup
+   ZIP 12B: token login (DataStore) tidak boleh ikut backup.
+-->
+<full-backup-content>
+    <exclude domain="file" path="datastore/" />
+</full-backup-content>

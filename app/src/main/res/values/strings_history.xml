@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ZIP 08: Riwayat dan Rekap Kuis -->
+    <string name="history_button">Riwayat</string>
+    <string name="history_back_description">Kembali</string>
+
+    <string name="history_title">Riwayat Kuis</string>
+    <string name="history_subtitle">Semua pengerjaan kuis di akun ini, dari yang terbaru.</string>
+    <string name="history_summary">%1$d pengerjaan tercatat</string>
+    <string name="history_storage_note">Riwayat tersimpan di perangkat ini untuk akun yang sedang masuk, belum di server.</string>
+    <string name="history_counts">Benar %1$d · Salah %2$d</string>
+    <string name="history_empty_title">Belum ada riwayat</string>
+    <string name="history_empty_body">Kerjakan satu kuis sampai selesai, lalu hasilnya akan muncul di sini.</string>
+    <string name="history_legacy_date">Tanggal tidak tercatat</string>
+    <string name="history_legacy_counts">%1$d pengerjaan sebelum fitur riwayat · tanpa rincian jawaban</string>
+    <string name="history_score_unknown">-</string>
+
+    <string name="history_detail_title">Detail Riwayat</string>
+    <string name="history_detail_unavailable">Rincian pengerjaan ini tidak tersedia.</string>
+
+    <string name="recap_button">Rekap hasil</string>
+    <string name="recap_title">Rekap Hasil Kuis</string>
+    <string name="recap_subtitle">Ringkasan dari semua pengerjaan di akun ini.</string>
+    <string name="recap_note">Dihitung dari hasil yang tersimpan di perangkat ini. Rata-rata memakai nilai yang tercatat.</string>
+    <string name="recap_label_total">Total pengerjaan</string>
+    <string name="recap_label_done">Kategori dikerjakan</string>
+    <string name="recap_label_average">Rata-rata nilai</string>
+    <string name="recap_label_best">Nilai terbaik</string>
+    <string name="recap_done_value">%1$d dari %2$d</string>
+    <string name="recap_none">-</string>
+    <string name="recap_top_title">Kategori nilai tertinggi</string>
+    <string name="recap_top_value">%1$s · nilai terbaik %2$d</string>
+    <string name="recap_top_none">Belum ada data</string>
+    <string name="recap_bars_title">Nilai terbaik per kategori</string>
+    <string name="recap_not_done">Belum</string>
+    <string name="recap_empty_note">Belum ada hasil kuis. Kerjakan kuis dulu agar rekap terisi.</string>
+</resources>

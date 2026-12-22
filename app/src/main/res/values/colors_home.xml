@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ZIP 05: jalur progres di atas kartu biru (putih transparan) -->
+    <color name="ds_progress_track_on_blue">#33FFFFFF</color>
+</resources>
