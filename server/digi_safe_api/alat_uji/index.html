@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alat uji DIGI SAFE API (hanya untuk laptop sendiri)</title>
+<style>
+body{font-family:Segoe UI,Arial,sans-serif;max-width:860px;margin:16px auto;padding:0 12px;color:#172B4D;background:#F5F7FA}
+h1{font-size:20px;color:#1769D2}fieldset{background:#fff;border:1px solid #cfd8e6;border-radius:10px;margin:10px 0}
+legend{font-weight:600;color:#1769D2}input{padding:6px;margin:3px;border:1px solid #bbb;border-radius:6px}
+button{padding:7px 12px;margin:3px;border:0;border-radius:8px;background:#1769D2;color:#fff;cursor:pointer}
+pre{background:#172B4D;color:#EAF2FF;padding:10px;border-radius:8px;white-space:pre-wrap;word-break:break-all;min-height:80px}
+.w{background:#fff3cd;padding:8px;border-radius:8px}
+</style></head><body>
+<h1>Alat uji DIGI SAFE API</h1>
+<p class="w">Halaman ini hanya untuk menguji di laptop sendiri. <b>Hapus folder alat_uji</b> sebelum server dipasang online.</p>
+<fieldset><legend>1. Cek server</legend>
+<button onclick="go('GET','/health')">Cek API</button>
+<button onclick="go('GET','/health/db')">Cek database</button></fieldset>
+<fieldset><legend>2. Akun</legend>
+Nama <input id="nama" value="Penguji Satu"> Email <input id="email" value="penguji1@example.com"> Sandi <input id="sandi" value="rahasia123"><br>
+<button onclick="go('POST','/auth/register',{name:v('nama'),email:v('email'),password:v('sandi')})">Daftar</button>
+<button onclick="login()">Masuk</button>
+<button onclick="go('GET','/me')">Akun saya</button>
+<button onclick="go('POST','/auth/logout');tok=''">Keluar</button><br>
+Token aktif: <code id="tok">(belum masuk)</code></fieldset>
+<fieldset><legend>3. Progres materi</legend>
+Materi <input id="mid" value="phishing_1">
+<button onclick="go('PUT','/progress/materials/'+v('mid'),{completed:true})">Tandai selesai</button>
+<button onclick="go('PUT','/progress/materials/'+v('mid'),{completed:false})">Batalkan</button>
+<button onclick="go('GET','/progress/materials')">Daftar selesai</button></fieldset>
+<fieldset><legend>4. Kuis</legend>
+<button onclick="go('POST','/quiz/attempts',{clientUuid:uid(),quizId:'phishing',score:75,correct:3,total:4,takenAtMs:Date.now(),answers:[0,1,null,3].map((s,i)=>({questionId:'phishing_q'+(i+1),selectedIndex:s}))})">Kirim hasil kuis contoh (uji)</button>
+<button onclick="go('GET','/quiz/attempts')">Riwayat</button>
+<button onclick="go('GET','/quiz/summary')">Ringkasan</button></fieldset>
+<fieldset><legend>5. Simulasi</legend>
+<button onclick="go('POST','/simulation/attempts',{clientUuid:uid(),scenarioId:'wifi_cafe',score:67,safe:1,fair:1,risky:1,takenAtMs:Date.now(),choices:[0,1,2]})">Kirim hasil simulasi contoh (uji)</button>
+<button onclick="go('GET','/simulation/attempts')">Riwayat</button>
+<button onclick="go('GET','/profile/summary')">Ringkasan profil</button></fieldset>
+<p>Data yang dikirim tombol "contoh" hanya untuk uji dan akan tersimpan di akun penguji ini. Gunakan akun uji, bukan akun asli.</p>
+<h3>Balasan server</h3><pre id="out">(belum ada)</pre>
+<script>
+let tok='';const base='../v1';
+const v=id=>document.getElementById(id).value;
+const uid=()=>crypto.randomUUID?crypto.randomUUID():'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g,c=>{const r=Math.random()*16|0;return(c=='x'?r:(r&3|8)).toString(16)});
+async function go(m,p,b){const h={'Content-Type':'application/json'};if(tok)h.Authorization='Bearer '+tok;
+ try{const r=await fetch(base+p,{method:m,headers:h,body:b?JSON.stringify(b):undefined});const t=await r.text();let j;try{j=JSON.stringify(JSON.parse(t),null,2)}catch(e){j=t}
+ document.getElementById('out').textContent=m+' '+p+'\nKode HTTP: '+r.status+'\n\n'+j;return t}catch(e){document.getElementById('out').textContent='Tidak bisa terhubung: '+e;return null}}
+async function login(){const t=await go('POST','/auth/login',{email:v('email'),password:v('sandi')});
+ try{const j=JSON.parse(t);if(j.success){tok=j.data.token;document.getElementById('tok').textContent=tok.slice(0,12)+'... (disimpan di halaman ini saja)'}}catch(e){}}
+</script></body></html>
